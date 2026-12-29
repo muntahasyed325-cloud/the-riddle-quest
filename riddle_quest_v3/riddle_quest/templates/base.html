@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Riddle Quest</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="{% block theme %}home{% endblock %}{% if not session.get('animations', true) %} still{% endif %}">
+<nav>{% for route, label in [('index','Home'),('game_map','Map'),('dashboard','Dashboard'),('how_to_play','How to play'),('settings','Settings')] %}<a href="{{ url_for(route) }}">{{ label }}</a>{% endfor %}</nav>
+{% set world = self.theme()|trim %}{% include "scene.html" %}
+<main>
+{% for kind, message in get_flashed_messages(with_categories=true) %}<p class="msg {{ kind }}" role="status">{{ message }}</p>{% endfor %}
+{% block content %}{% endblock %}
+</main>
+<script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>

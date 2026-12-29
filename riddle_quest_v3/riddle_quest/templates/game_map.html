@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block content %}
+<h1>World map</h1>
+<img class="avatar" src="{{ url_for('static', filename='images/avatars/' ~ player.avatar ~ '.svg') }}" alt="{{ player.avatar }}">
+<p>{{ player.name }}. Score {{ player.score }}. Keys {{ player.completed|length }}/6. Stars {{ player.completed.values()|sum }}/18.</p>
+<div class="path">
+{% for l in levels %}
+{% if unlocked[loop.index0] %}<a class="world {{ l.theme }}{% if loop.index == player.completed|length + 1 and loop.index > 1 %} new{% endif %}" href="{{ url_for('level', level_id=loop.index) }}">{{ loop.index }}. {{ l.name }} {% if loop.index|string in player.completed %}✅ {{ '⭐' * player.completed[loop.index|string] }}{% endif %}</a>
+{% else %}<div class="world locked">🔒 {{ loop.index }}. {{ l.name }}</div>{% endif %}
+{% endfor %}
+</div>
+<a href="{{ url_for('index') }}">Main menu</a>
+{% endblock %}

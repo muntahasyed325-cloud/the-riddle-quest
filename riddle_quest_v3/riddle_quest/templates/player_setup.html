@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block content %}
+<h1>Create your adventurer</h1>
+<form method="post">
+<input type="hidden" name="csrf" value="{{ session.csrf }}">
+<label>Name <input name="name" maxlength="20" required></label>
+<fieldset><legend>Avatar</legend>{% for a in avatars %}<label class="pick"><input type="radio" name="avatar" value="{{ a }}" {% if loop.first %}checked{% endif %}><img class="avatar" src="{{ url_for('static', filename='images/avatars/' ~ a ~ '.svg') }}" alt="{{ a }}"><br>{{ a|title }}</label>{% endfor %}</fieldset>
+<label>Difficulty <select name="difficulty"><option>Easy</option><option selected>Normal</option><option>Hard</option></select></label>
+<button>Begin the quest</button>
+</form>
+{% endblock %}

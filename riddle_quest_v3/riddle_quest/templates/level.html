@@ -1,0 +1,24 @@
+{% extends "base.html" %}{% block theme %}{{ info.theme }}{% endblock %}{% block content %}
+{% if riddle and state.index == 0 and not state.mistakes and not state.hints %}<div class="intro">World {{ level_id }}<br>{{ info.name }}</div>{% endif %}
+<h1>{{ info.name }}</h1>
+<img class="hero" src="{{ url_for('static', filename='images/' ~ info.theme ~ '.svg') }}" alt="{{ {'jungle':'Elephant','ocean':'Treasure chest','castle':'Friendly ghost','space':'Spaceship','library':'Magic book','guardian':'Dragon guardian'}[info.theme] }}">
+<p>Score {{ player.score }}</p>
+{% set solved = total if not riddle else state.index %}
+<progress value="{{ solved }}" max="{{ total }}">{{ solved }}/{{ total }}</progress>
+{% if riddle %}
+<h2>Riddle {{ state.index + 1 }} of {{ total }}</h2>
+<p>Difficulty: {{ riddle.rating }}</p>
+<p class="riddle">{{ riddle.question }}</p>
+{% if state.index in state.hints %}<p class="msg hint">Hint: {{ riddle.hint }}{% if player.difficulty == "Easy" %} The answer starts with “{{ riddle.answers[0][0] }}”.{% endif %}</p>{% endif %}
+<form method="post" action="{{ url_for('play') }}">
+<input type="hidden" name="csrf" value="{{ session.csrf }}">
+<input type="hidden" name="level_id" value="{{ level_id }}">
+<input type="hidden" name="riddle" value="{{ state.index }}">
+<input name="answer" maxlength="60" aria-label="Your answer" placeholder="Your answer" autocomplete="off" autofocus>
+<!-- Enter key checks the answer: this is the first button -->
+<button formaction="/submit_answer">Check answer</button>
+<button formaction="/use_hint">Show hint (lowers points)</button>
+</form>
+{% else %}<p>This world is restored.</p>{% endif %}
+<a class="btn" href="{{ url_for('game_map') }}">Back to map</a>
+{% endblock %}

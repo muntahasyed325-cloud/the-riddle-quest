@@ -1,0 +1,347 @@
+[
+ {
+  "theme": "jungle",
+  "name": "The Jungle Mystery",
+  "riddles": [
+   {
+    "question": "A monkey, a squirrel and a parrot race up a coconut tree. Who gets a banana first?",
+    "answers": [
+     "none",
+     "no one",
+     "nobody"
+    ],
+    "hint": "Read the name of the tree.",
+    "explanation": "Coconut trees do not grow bananas.",
+    "rating": "Easy"
+   },
+   {
+    "question": "How far can a monkey run into the jungle before his mother starts shouting that he is running out of it?",
+    "answers": [
+     "half",
+     "halfway",
+     "half way"
+    ],
+    "hint": "After one point, is he still going in?",
+    "explanation": "Past halfway he is running out.",
+    "rating": "Easy"
+   },
+   {
+    "question": "The leopard is the worst at hide and seek. He says it is not his fault, because he is always ___.",
+    "answers": [
+     "spotted"
+    ],
+    "hint": "Look at his coat.",
+    "explanation": "A leopard is covered in spots.",
+    "rating": "Easy"
+   },
+   {
+    "question": "Which jungle \"ant\" weighs more than a car and would ruin any picnic?",
+    "answers": [
+     "elephant",
+     "elephants"
+    ],
+    "hint": "The word ant is hiding at the end.",
+    "explanation": "Eleph-ANT.",
+    "rating": "Medium"
+   },
+   {
+    "question": "A snail is late for a jungle party on top of a 10 m tree. He climbs 3 m each day and slips 2 m each night. On which day does he arrive?",
+    "answers": [
+     "8",
+     "eight",
+     "8th",
+     "eighth",
+     "day 8"
+    ],
+    "hint": "On the last day he does not slip.",
+    "explanation": "After 7 days he is at 7 m, and on day 8 he reaches 10 m.",
+    "rating": "Medium"
+   }
+  ]
+ },
+ {
+  "theme": "ocean",
+  "name": "The Ocean Secret",
+  "riddles": [
+   {
+    "question": "I have three hearts, blue blood and eight arms, so I can hug you and still hold my phone. Who am I?",
+    "answers": [
+     "octopus"
+    ],
+    "hint": "Count the arms.",
+    "explanation": "An octopus has three hearts.",
+    "rating": "Easy"
+   },
+   {
+    "question": "No brain, no heart, no bones, yet I have survived for millions of years. Some people call that goals. Who am I?",
+    "answers": [
+     "jellyfish",
+     "jelly fish"
+    ],
+    "hint": "I wobble and I sting.",
+    "explanation": "Jellyfish have no brain, heart or bones.",
+    "rating": "Easy"
+   },
+   {
+    "question": "A ship's ladder has 3 rungs under water. The captain panics because the tide will rise 1 metre. How many rungs will be under water?",
+    "answers": [
+     "3",
+     "three"
+    ],
+    "hint": "What does a ship do?",
+    "explanation": "The ship floats up with the tide.",
+    "rating": "Easy"
+   },
+   {
+    "question": "In which sea can even the laziest swimmer float like a king, with no shark to disturb him?",
+    "answers": [
+     "dead sea"
+    ],
+    "hint": "It is extremely salty.",
+    "explanation": "Salt makes you float in the Dead Sea.",
+    "rating": "Medium"
+   },
+   {
+    "question": "3 octopuses and 2 five-armed starfish want a group hug. How many arms are in the hug?",
+    "answers": [
+     "34",
+     "thirty four"
+    ],
+    "hint": "Octopus: 8 arms.",
+    "explanation": "3 x 8 + 2 x 5 = 34.",
+    "rating": "Medium"
+   }
+  ]
+ },
+ {
+  "theme": "castle",
+  "name": "The Haunted Castle",
+  "riddles": [
+   {
+    "question": "The castle ghost is a terrible liar, because everyone can see right ___ him.",
+    "answers": [
+     "through"
+    ],
+    "hint": "He is transparent.",
+    "explanation": "You can see through a ghost.",
+    "rating": "Medium"
+   },
+   {
+    "question": "Which \"room\" will you never find a ghost in, because it has no doors and no windows?",
+    "answers": [
+     "mushroom",
+     "mush room"
+    ],
+    "hint": "You can eat it.",
+    "explanation": "A mushroom is a room only in name.",
+    "rating": "Medium"
+   },
+   {
+    "question": "The vampire loves dinner, but which \"meat\" order makes him run out of the castle screaming?",
+    "answers": [
+     "steak",
+     "stake"
+    ],
+    "hint": "It sounds like a sharp piece of wood.",
+    "explanation": "Steak sounds like stake.",
+    "rating": "Medium"
+   },
+   {
+    "question": "Who refused to go to the castle party because he had no body to go with?",
+    "answers": [
+     "skeleton",
+     "the skeleton"
+    ],
+    "hint": "He is all bones.",
+    "explanation": "No body, only bones.",
+    "rating": "Hard"
+   },
+   {
+    "question": "The castle clock takes 5 seconds to strike 6. A nervous ghost waits for midnight. How many seconds does it take to strike 12?",
+    "answers": [
+     "11",
+     "eleven"
+    ],
+    "hint": "Count the gaps between strikes.",
+    "explanation": "6 strikes have 5 gaps; 12 strikes have 11.",
+    "rating": "Hard"
+   }
+  ]
+ },
+ {
+  "theme": "space",
+  "name": "Space Challenge",
+  "riddles": [
+   {
+    "question": "Which key on the keyboard is every astronaut's favourite?",
+    "answers": [
+     "space bar",
+     "spacebar",
+     "space",
+     "space key"
+    ],
+    "hint": "It is the longest key.",
+    "explanation": "The space bar.",
+    "rating": "Medium"
+   },
+   {
+    "question": "On which planet could you say \"see you tomorrow\" and wait longer than a whole year of that planet?",
+    "answers": [
+     "venus"
+    ],
+    "hint": "It is the second planet.",
+    "explanation": "A day on Venus is longer than its year.",
+    "rating": "Medium"
+   },
+   {
+    "question": "How does the Moon cut its own hair?",
+    "answers": [
+     "eclipse",
+     "eclipse it",
+     "e clipse"
+    ],
+    "hint": "Sun, Earth and Moon line up.",
+    "explanation": "E-clipse it.",
+    "rating": "Medium"
+   },
+   {
+    "question": "An alien sells 1 kg of iron and 1 kg of cotton on the Moon. Which one weighs more?",
+    "answers": [
+     "same",
+     "equal",
+     "neither",
+     "both",
+     "both same"
+    ],
+    "hint": "Read the numbers.",
+    "explanation": "Equal mass has equal weight.",
+    "rating": "Hard"
+   },
+   {
+    "question": "I have a long tail but I am not a dog. One famous member of my family visits Earth about every 76 years. What am I?",
+    "answers": [
+     "comet",
+     "halley",
+     "halley's comet"
+    ],
+    "hint": "Think of Halley.",
+    "explanation": "Halley's Comet returns about every 76 years.",
+    "rating": "Hard"
+   }
+  ]
+ },
+ {
+  "theme": "library",
+  "name": "The Lost Library",
+  "riddles": [
+   {
+    "question": "Which building has the most stories, yet never gossips?",
+    "answers": [
+     "library"
+    ],
+    "hint": "You are inside one.",
+    "explanation": "A library is full of stories.",
+    "rating": "Hard"
+   },
+   {
+    "question": "The librarian's money helper has three double letters in a row. What is this job?",
+    "answers": [
+     "bookkeeper",
+     "book keeper"
+    ],
+    "hint": "Books plus keeping.",
+    "explanation": "bookkeeper: oo, kk, ee.",
+    "rating": "Hard"
+   },
+   {
+    "question": "Which word is always spelled incorrectly, even in the library's best dictionary?",
+    "answers": [
+     "incorrectly"
+    ],
+    "hint": "Read the question slowly.",
+    "explanation": "The word is \"incorrectly\".",
+    "rating": "Hard"
+   },
+   {
+    "question": "A book and a bookmark cost 110 rupees. The book costs 100 more than the bookmark. What is the price of the bookmark?",
+    "answers": [
+     "5",
+     "five",
+     "5 rupees"
+    ],
+    "hint": "It is not 10.",
+    "explanation": "5 + 105 = 110.",
+    "rating": "Hard"
+   },
+   {
+    "question": "In the library of letters, I appear once in \"minute\", twice in \"moment\" and never in \"a thousand years\". What am I?",
+    "answers": [
+     "m",
+     "letter m"
+    ],
+    "hint": "Look at the spelling.",
+    "explanation": "The letter M.",
+    "rating": "Hard"
+   }
+  ]
+ },
+ {
+  "theme": "guardian",
+  "name": "The Final Guardian",
+  "riddles": [
+   {
+    "question": "The Guardian dragon has 3 heads with 2 eyes each. One head is snoring. How many eyes are watching you?",
+    "answers": [
+     "4",
+     "four"
+    ],
+    "hint": "The sleeping head has closed eyes.",
+    "explanation": "2 awake heads x 2 eyes = 4.",
+    "rating": "Hard"
+   },
+   {
+    "question": "Which two meals can the dragon never eat for breakfast?",
+    "answers": [
+     "lunch and dinner",
+     "lunch dinner",
+     "dinner and lunch",
+     "lunch & dinner"
+    ],
+    "hint": "Think of the other meals.",
+    "explanation": "Lunch and dinner are not breakfast.",
+    "rating": "Hard"
+   },
+   {
+    "question": "I am the dragon's best friend. Feed me and I grow, give me a drink and I die. What am I?",
+    "answers": [
+     "fire"
+    ],
+    "hint": "It is hot.",
+    "explanation": "Water puts out fire.",
+    "rating": "Hard"
+   },
+   {
+    "question": "The Guardian guards something you can break without ever touching it. What is it?",
+    "answers": [
+     "promise",
+     "a promise",
+     "your promise",
+     "oath"
+    ],
+    "hint": "You give it with words.",
+    "explanation": "A promise can be broken.",
+    "rating": "Hard"
+   },
+   {
+    "question": "The final seal: I am always in front of you, but even a three-headed dragon cannot see me. What am I?",
+    "answers": [
+     "future",
+     "the future"
+    ],
+    "hint": "It is about time.",
+    "explanation": "The future is ahead but unseen.",
+    "rating": "Hard"
+   }
+  ]
+ }
+]

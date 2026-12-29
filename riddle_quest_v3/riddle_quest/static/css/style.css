@@ -1,0 +1,104 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:18px/1.6 Georgia,serif;color:#f4efff;background:linear-gradient(160deg,#0d1240,#35165c);background-attachment:fixed}
+main{max-width:620px;margin:auto;padding:24px;text-align:center}
+h1{color:#ffd56a;line-height:1.2;text-shadow:0 0 18px #b58cff}
+a{color:#ffd56a}
+.btn,button,.world{display:block;width:100%;margin:10px 0;padding:12px;border:1px solid #ffd56a;border-radius:12px;background:#2b1b66;color:#fff;font:inherit;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover,button:hover,a.world:hover{transform:translateY(-2px);box-shadow:0 0 16px #b58cff}
+.locked{opacity:.5;cursor:default}
+input:not([type=radio]),select{width:100%;padding:12px;border-radius:8px;border:0;font:inherit}
+input[type=hidden]{display:none}
+.pick{display:inline-block;margin:0 12px;font-size:30px}
+progress{width:100%}
+.riddle{font-size:22px}
+.msg{padding:10px;border-radius:8px;background:#0008}
+.good{border:2px solid #6dffb0;animation:pop .5s}
+.bad{border:2px solid #ff8aa0;animation:shake .4s}
+.portal{width:140px;height:140px;margin:auto;border-radius:50%;background:conic-gradient(#3fc8ff,#b58cff,#ffd56a,#3fc8ff);filter:blur(3px);animation:spin 8s linear infinite}
+.jungle{background-color:#0f4a2a;background-image:linear-gradient(#0f4a2a,#062515)}
+.ocean{background-image:linear-gradient(#0a6b91,#031d3d)}
+.castle{background-image:linear-gradient(#34304f,#0e0b1c)}
+.space{background-image:radial-gradient(#2a1a5e,#02020d)}
+.library{background-image:linear-gradient(#5a3418,#1d0f07)}
+.guardian{background-image:linear-gradient(#6b1230,#170418)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pop{from{transform:scale(.8)}}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+nav a{display:inline-block;padding:10px}
+.card{padding:12px 24px;border-radius:12px;background:#0006}
+.reward{font-size:80px;margin:0;animation:pop .8s}
+.still *{animation:none!important;transition:none!important}
+
+body{overflow-x:hidden}
+.scene{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.scene i{position:absolute;font-style:normal;font-size:34px;opacity:.65;left:calc(var(--n)*18% + 2%);top:calc(12% + var(--n)*31%);animation:float calc(5s + var(--n)*1s) ease-in-out infinite alternate}
+.scene i:nth-child(n+4){top:auto;bottom:calc((var(--n) - 3)*4%)}
+.ocean .scene i:nth-child(-n+4){animation:swim calc(12s + var(--n)*3s) linear infinite alternate}
+.space .scene i:first-child{animation:spin 20s linear infinite}
+.space .scene i:nth-child(2){animation:shoot 5s linear infinite}
+.hero{width:150px;height:150px;animation:float 3s ease-in-out infinite alternate}
+.intro{position:fixed;inset:0;z-index:5;display:flex;align-items:center;justify-content:center;font-size:36px;color:#ffd56a;background:#080518;opacity:0;visibility:hidden;pointer-events:none;animation:intro 2.2s}
+.stage{position:relative;width:240px;height:200px;margin:auto;overflow:hidden;border-radius:16px}
+.stage img{width:100%;height:100%}
+.stage b{position:absolute;top:0;width:50%;height:100%;background:repeating-linear-gradient(90deg,#6b4220 0 18px,#4a2c12 18px 22px);transform:translateX(-100%);animation:left 2s ease-in}
+.stage b:last-child{left:50%;transform:translateX(100%);animation-name:right}
+.ocean-end img,.library-end img{animation:reveal 1.8s}
+.space-end{box-shadow:0 0 50px 15px #7d5cff;animation:galaxy 3s}
+.world.new{animation:unlock 1.2s 3}
+.confetti{position:fixed;top:-12px;width:8px;height:12px;z-index:6;pointer-events:none;animation:fall 3s linear both}
+@keyframes float{to{transform:translateY(-14px)}}
+@keyframes swim{to{transform:translateX(70vw)}}
+@keyframes shoot{to{transform:translate(70vw,40vh);opacity:0}}
+@keyframes intro{0%,70%{opacity:1;visibility:visible}}
+@keyframes left{0%,30%{transform:none}}
+@keyframes right{0%,30%{transform:none}}
+@keyframes reveal{from{transform:scale(.1) rotate(-20deg);opacity:0}}
+@keyframes galaxy{from{transform:rotate(-360deg) scale(.2)}}
+@keyframes unlock{50%{box-shadow:0 0 25px #ffd56a;transform:scale(1.04)}}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+.badge{border:2px solid #ffd56a;animation:pop .8s}
+.mute{display:inline-block;width:auto;margin:0 6px;padding:4px 10px;font-size:14px}
+input[type=range]{display:block;padding:0}
+nav{text-align:center}
+.scene::before{content:"";position:absolute;left:-3%;right:-3%;bottom:0;height:30vh;background-size:100% 100%;transform:translateX(var(--shift,0));opacity:.85}
+.scene i{translate:var(--shift,0)}
+.avatar{width:80px;height:80px;vertical-align:middle}
+.pick{font-size:16px;margin:4px}
+.path .world{width:80%}
+.path .world:nth-child(even){margin-left:20%}
+.hint{border:2px dashed #ffd56a;animation:pop .6s}
+progress{height:16px;accent-color:#ffd56a}
+h1,h2,p,.world{overflow-wrap:anywhere}
+@media (max-width:480px){main{padding:14px}h1{font-size:28px}nav a{padding:8px 6px;font-size:15px}.path .world{width:92%}.path .world:nth-child(even){margin-left:8%}}
+.home .scene::before{background-image:url(../images/backgrounds/home.svg)}
+.jungle .scene::before{background-image:url(../images/backgrounds/jungle.svg)}
+.ocean .scene::before{background-image:url(../images/backgrounds/ocean.svg)}
+.castle .scene::before{background-image:url(../images/backgrounds/castle.svg)}
+.space .scene::before{background-image:url(../images/backgrounds/space.svg)}
+.library .scene::before{background-image:url(../images/backgrounds/library.svg)}
+.guardian .scene::before{background-image:url(../images/backgrounds/guardian.svg)}
+
+main{padding-bottom:190px}
+.hero{width:110px;height:110px}
+.riddle{background:#000a;border-radius:12px;padding:12px}
+.actor{position:absolute;translate:var(--shift,0)}
+.sway{transform-origin:bottom;animation:sway 4s ease-in-out infinite alternate}
+.float{animation:float 3s ease-in-out infinite alternate}
+.drift{animation:drift 8s ease-in-out infinite alternate}
+.flicker{animation:flicker 1.6s ease-in-out infinite alternate}
+.haunt{opacity:.7;animation:haunt 7s ease-in-out infinite}
+/* fish and bats turn round (scaleX) only when off screen, so they always face forward */
+.swim{left:0;transform:translateX(30vw);animation:cross linear infinite}
+.castle{background-image:radial-gradient(circle at 18% 14%,#fffbe0 0 38px,#fffbe055 40px,transparent 110px),linear-gradient(#1c1236,#020104)}
+.castle .scene::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 70%,#b8c4ff33);animation:storm 9s infinite}
+.space{background-image:radial-gradient(2px 2px at 20px 30px,#fff 50%,transparent),radial-gradient(1px 1px at 90px 120px,#fff 50%,transparent),radial-gradient(1px 1px at 160px 60px,#fff 50%,transparent),radial-gradient(2px 2px at 200px 170px,#fff 50%,transparent),radial-gradient(1px 1px at 60px 190px,#fff 50%,transparent),radial-gradient(circle at 70% 30%,#4b2a8a,#02020d 70%);background-size:230px 230px,230px 230px,230px 230px,230px 230px,230px 230px,100% 100%}
+.library{background-image:linear-gradient(#1a0c0399,#1a0c03cc),repeating-linear-gradient(transparent 0 100px,#3b1f0c 100px 114px),repeating-linear-gradient(90deg,#8c2f22 0 16px,#1f5b4a 16px 27px,#b8862b 27px 36px,#263f7a 36px 57px,#5a2a68 57px 69px,#1a0c03 69px 72px)}
+.library .scene::before{display:none}
+.guardian{background-image:radial-gradient(circle at 50% 100%,#ff5a1f88,transparent 55%),linear-gradient(#3a0a3f,#12020c)}
+@keyframes cross{0%{transform:translateX(-230px) scaleX(1)}49.9%{transform:translateX(100vw) scaleX(1)}50%{transform:translateX(100vw) scaleX(-1)}99.9%{transform:translateX(-230px) scaleX(-1)}}
+@keyframes sway{from{rotate:-2deg}to{rotate:3deg}}
+@keyframes drift{to{transform:translate(25px,-35px) rotate(12deg)}}
+@keyframes flicker{to{opacity:.7;transform:scale(1.04)}}
+@keyframes haunt{0%,100%{opacity:0}50%{opacity:.8;transform:translate(40px,-30px)}}
+@keyframes storm{0%,92%,100%{background-color:transparent}95%{background-color:#cfd6ff30}}

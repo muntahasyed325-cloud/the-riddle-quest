@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block content %}
+<img class="avatar" src="{{ url_for('static', filename='images/avatars/' ~ player.avatar ~ '.svg') }}" alt="{{ player.avatar }}"><h1>{{ player.name }}</h1>
+<p>Rank: {{ rank }}</p>
+<p class="card">Difficulty: {{ player.difficulty }}<br>Total score: {{ player.score }}<br>Worlds completed: {{ player.completed|length }}/6<br>Current world: {{ "All restored" if won else levels[player.completed|length].name }}<br>Stars: {{ player.completed.values()|sum }}/18<br>Magical keys: {{ "🗝️" * player.completed|length or "none yet" }}<br>Riddles solved: {{ solved }}/{{ total }}</p>
+<progress value="{{ solved }}" max="{{ total }}"></progress>
+<h2>Achievements</h2>{% for name, text, earned in badges %}<p class="card {{ '' if earned else 'locked' }}">{{ "🏅" if earned else "🔒" }} {{ name }}<br><small>{{ text }}</small></p>{% endfor %}<a class="btn" href="{{ url_for('game_map') }}">Back to map</a>
+{% endblock %}

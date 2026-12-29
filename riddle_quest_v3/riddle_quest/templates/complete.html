@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block theme %}{{ info.theme }}{% endblock %}{% block content %}
+<h1>{{ info.name }} restored!</h1>
+<div class="stage {{ info.theme }}-end" data-confetti>
+<img src="{{ url_for('static', filename='images/' ~ info.theme ~ '.svg') }}" alt="">
+{% if info.theme in ('jungle', 'castle') %}<b></b><b></b>{% endif %}
+</div>
+<p>{{ {'jungle':'The jungle gate swings open.','ocean':'The treasure chest opens.','castle':'The ancient door unlocks.','space':'The galaxy lights up.','library':'A hidden magic book appears.'}.get(info.theme, '') }}</p>
+<p class="reward">{% if info.theme == 'ocean' %}💰{% endif %}🗝️</p><p>You earned a magical key and {{ "⭐" * stars }}</p>
+<a class="btn" href="{{ url_for('level', level_id=level_id + 1) }}">Enter the next world</a>
+<a class="btn" href="{{ url_for('game_map') }}">Back to map</a>
+{% endblock %}

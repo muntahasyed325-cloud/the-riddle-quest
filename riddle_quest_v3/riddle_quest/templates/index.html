@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block content %}
+<div class="portal"></div>
+<h1>The Riddle Quest</h1>
+<p>A Mystery Brain Adventure. The world's magic has vanished. Solve six worlds of riddles to bring it back.</p>
+<a class="btn" href="{{ url_for('start') }}">Start adventure</a>
+{% if player %}<a class="btn" href="{{ url_for('game_map') }}">Continue as {{ player.name }}</a>{% endif %}
+<a class="btn" href="{{ url_for('how_to_play') }}">How to play</a>
+<a class="btn" href="{{ url_for('settings') }}">Settings</a>
+<h2>About the game</h2>
+<p>Six worlds, thirty riddles and one Final Guardian. A Programming Fundamentals project built with Python and Flask.</p>
+{% endblock %}

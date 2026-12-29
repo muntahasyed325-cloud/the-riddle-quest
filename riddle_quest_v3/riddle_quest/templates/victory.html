@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block content %}
+<div class="portal" data-confetti></div><h1>The magic is restored!</h1>
+<p>Congratulations, Adventurer! You have solved every mystery, conquered every challenge, and restored the lost magic. Your journey will never be forgotten!</p>
+<p class="card">Final score: {{ player.score }}<br>Stars: {{ player.completed.values()|sum }}/18<br>Worlds: {{ player.completed|length }}/6<br>Riddles solved: {{ solved }}</p>
+<h2>Achievements</h2>{% for name, text, earned in badges %}<p class="card {{ '' if earned else 'locked' }}">{{ "🏅" if earned else "🔒" }} {{ name }}<br><small>{{ text }}</small></p>{% endfor %}<form method="post" action="{{ url_for('reset_progress') }}"><input type="hidden" name="csrf" value="{{ session.csrf }}"><button name="confirm" value="yes">Play again (clears progress)</button></form><a class="btn" href="{{ url_for('index') }}">Return to main menu</a>
+{% endblock %}

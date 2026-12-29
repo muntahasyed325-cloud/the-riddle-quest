@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block content %}
+<h1>Settings</h1>
+<form method="post"><input type="hidden" name="csrf" value="{{ session.csrf }}"><label><input type="checkbox" name="animations" {% if session.get('animations', true) %}checked{% endif %}> Show animations</label><button>Save settings</button></form>
+<h2>Sound</h2>
+<label><input type="checkbox" data-audio="musicOn"> Background music</label>
+<label>Music volume <input type="range" min="0" max="1" step="0.05" data-audio="music"></label>
+<label><input type="checkbox" data-audio="fxOn"> Sound effects</label>
+<label>Effects volume <input type="range" min="0" max="1" step="0.05" data-audio="fx"></label>
+{% if player %}<h2>Reset progress</h2><form method="post" action="{{ url_for('reset_progress') }}"><input type="hidden" name="csrf" value="{{ session.csrf }}"><label><input type="checkbox" name="confirm" value="yes" required> Yes, erase my score, stars and keys</label><button>Reset progress</button></form>{% endif %}
+{% endblock %}

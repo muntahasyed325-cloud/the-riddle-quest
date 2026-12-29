@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block content %}
+<h1>How to play</h1>
+<ol class="card">
+<li>Press Start adventure and create your adventurer.</li>
+<li>Type an answer to each riddle. Capital letters and extra spaces don't matter.</li>
+<li>A correct answer earns 100 points. After a hint it earns {{ hint_points.Easy }} on Easy, {{ hint_points.Normal }} on Normal and {{ hint_points.Hard }} on Hard.</li>
+<li>Solve all five riddles to get a 200 point bonus, a magical key and the next world. No wrong answers adds 100 more.</li>
+<li>Stars: one for finishing, one for no wrong answers, one for no hints.</li>
+<li>Complete all six worlds, ending with the Final Guardian, to restore the magic.</li>
+</ol>
+{% endblock %}
